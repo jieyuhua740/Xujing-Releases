@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "5.5.2",
-  "file": "Xujing-5.5.2.xupdate",
-  "size": 552178,
-  "sha256": "14a16f169558a8ae8dad44e34aba61c7f6fa4736c0dca0e4851a97b8ec400a6e",
+  "version": "5.5.3",
+  "file": "Xujing-5.5.3.xupdate",
+  "size": 552037,
+  "sha256": "974f9c6eea8df7133096d828034904993c7bebff85f36f3b44379ce871836947",
   "notes": [
-    "新增图文更新公告 · 升级后首次打开叙径，就能看到本版改动和操作步骤。关闭后不会在每次启动时重复弹出。",
-    "随时回看更新内容 · 在工作台点击「更新公告」，或在工程和阅读界面打开「帮助 → 更新公告」。历史版本按时间排列，断网也能看。",
-    "点击截图查看细节 · 点击下方任意截图可放大，按 Esc 返回公告。滚动阅读时，关闭按钮始终在右上角。"
+    "升级兼容性更新 · 此版本用于从 5.x 升级到叙径 6.0。工程、授权和本机备份保持不变。",
+    "重启后再检查一次 · 进入工作台，点击检查更新，安装 6.0.0。此过渡版本尚未包含 MCP 服务。",
+    "升级前请先保存 · 重要工程建议另存加密备份。"
   ],
-  "signature": "uu5eydmNt88nE3PP6LXT7YGzMGDscL29gjTs1Pm9oFFuAw2gsZ7F7HmCJY2i1nqOpySZz65LuBHkIDUiHo4mCA=="
+  "signature": "TaD3YIrU2amTSzvr6XWnbRYDLVGF36z24E/mDu2SZzuX8+9FBNlL6ecAUEXwlfeInZo2tv4P47AQCD4IoqggBA=="
 }
