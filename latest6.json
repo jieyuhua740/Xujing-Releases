@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.0.6",
-  "file": "Xujing-6.0.6.xupdate",
-  "size": 2113005,
-  "sha256": "1b01ec5c5c82ccc46df5a1b62bd4a55a5b3989dc8d4ea9e7a8e022db3c64bbcf",
+  "version": "6.1.0",
+  "file": "Xujing-6.1.0.xupdate",
+  "size": 2406873,
+  "sha256": "b81c6a66d596784479ca1b85ee36c1d604bc80475cbca2586bf92a28677ca8ce",
   "notes": [
-    "框选连线 · 从空白处拖动框选，选中多条线后可统一切换实线、虚线、折线或曲线。",
-    "独立组合 · 新组合可以不填名称，同名也不会合并。清空名称保留组合，右键可取消组合。",
-    "随画布缩放 · 标题、边距和控制点按画布比例缩放。未命名组合隐藏标题。"
+    "共享剧情 · 打开原创工程，从文件 → 共享剧情选择项目目录并发布。每个目录对应一部作品。",
+    "订阅与更新 · 读者在共享剧情中选择相同目录，核对作者指纹后订阅。启动时自动检查，可手动更新。",
+    "离线阅读 · 本机保留已接受的版本，更新沿用兼容存档与标记。作者再次发布时自动备份上一版。"
   ],
-  "signature": "dACUmHCO4IggBHK3yjN19dJNNvx800qO7qQNAeq9KFheexcjL5QU6I3b8AsL/Ws1EQCFXnHaxy3zWGMbGB0CDw=="
+  "signature": "WcDfu7cql3tNPoqpDNOmOYx3+2eooPQR6sVAA/7AaVUSYAQgL78d9TPXloVGNqbo5wT6nG0jwIMaCtLam9n4Dw=="
 }
