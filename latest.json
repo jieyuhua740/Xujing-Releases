@@ -1,0 +1,13 @@
+{
+  "platform": "XJ5-win-x64-45.8.2",
+  "version": "5.5.1",
+  "file": "Xujing-5.5.1.xupdate",
+  "size": 393979,
+  "sha256": "81626f772b8849d0c36ad29c6a2bbf754ecbcd4d233bf53fc94ae168e3a01b7f",
+  "notes": [
+    "更新源切换至 jieyuhua740 的公开仓库",
+    "后续版本可通过帮助菜单在线更新",
+    "保存并备份当前工程，校验通过后自动重启"
+  ],
+  "signature": "W7wDW+GJUYB/MLmFLj8P9I7LlE4YQmnkyI12dgEfOS/s+bPNBOl73xKiBBJXgtAZMvFi/zNeIvx/ZkAmpwqbDw=="
+}
