@@ -1,0 +1,13 @@
+{
+  "platform": "XJ5-win-x64-45.8.2",
+  "version": "6.0.0",
+  "file": "Xujing-6.0.0.xupdate",
+  "size": 814191,
+  "sha256": "4fdccdefbe0a675fbdfe4a378b4ba638a092b89b6a785600427c3a438bcc85eb",
+  "notes": [
+    "连接本机 AI · 打开本机工程，选择「AI → MCP 服务管理」。启动服务，再把连接配置粘贴到可信客户端的设置中。",
+    "预览与批量创作 · AI 可以读取选中段落、分析路线、创建分支和编辑角色变量。默认逐次确认，点「查看 AI 提案」核对变化。",
+    "备份与恢复 · 每次写入前创建命名版本。按 Ctrl+Z 撤销，或从「AI → AI 操作历史」恢复。切换工程将停止服务。"
+  ],
+  "signature": "Lu5RGC0gaRAFHOMqj6w4O68gtJIRC4eNwk/UBLs9V/qttlAF0Yl9QXpXIKTIiwdvLdij1BFrS7p56pFo2O5vBA=="
+}
