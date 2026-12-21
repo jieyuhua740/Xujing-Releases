@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.0.1",
-  "file": "Xujing-6.0.1.xupdate",
-  "size": 1131342,
-  "sha256": "ac17a6510ad59e093c4b65bfb008a8d1a575e117df81750d4c40f1ea12ed6e23",
+  "version": "6.0.2",
+  "file": "Xujing-6.0.2.xupdate",
+  "size": 1293537,
+  "sha256": "27ce9f288f070efade554bec6268f7d2b1b1e72286d680a9053323a1419319be",
   "notes": [
-    "背包 · 在角色右侧打开背包，添加道具的作用、获取位置和用法。按段落记录剧情时间，区分出现、获得和使用。",
-    "成就 · 选择到达哪些段落或结局后解锁。可要求全部满足或任一满足。",
-    "阅读进度 · 阅读时打开背包和成就查看当前路线的进度。阅读副本和独立网页也支持查看。"
+    "画布操作 · 在导航图内按空格加左键拖动图内内容。拖动连线菜单左侧手柄移动菜单，双击复位。",
+    "段落样式 · 可新建菱形，或在格式栏切换矩形与菱形。点击卡片右上方的编号，在编辑和剧情树之间同步。",
+    "连接与布局 · 左右拉线时，垂直位移超过起点高度的 2.5 倍才允许转为纵向。剧情树按编辑区上下顺序整理，优先拉直连续路径。"
   ],
-  "signature": "+amsdSVUtuXkZ9zyCQF2Feu+bOXQo1bvuLizgAvbOcu7nPCSgODoWUdU4e+G5dDfJMNIiKlCrdN5g0bNhV3wDA=="
+  "signature": "xETdcbefbvrwSqKAFh77NJKyim4jkKf8HQ0yDMFvkDGrFgEfAQJ/G1oEF9YuV92r3+8ZjdXWGECQ9A59kW3jCw=="
 }
