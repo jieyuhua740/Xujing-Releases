@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.0.3",
-  "file": "Xujing-6.0.3.xupdate",
-  "size": 1529585,
-  "sha256": "63af64c0bc19763f9da5caf7d876b21c2ef27332f3d91b64d7a6530d7c81adaf",
+  "version": "6.0.4",
+  "file": "Xujing-6.0.4.xupdate",
+  "size": 1781496,
+  "sha256": "fb03af4429743972a7ee8abbe5646d1888bb0f0be2456f0c6a944abc4fefef22",
   "notes": [
-    "形状与工具栏 · 拖动左侧手柄移动格式栏，双击复位。点击形状后再选择矩形或菱形。",
-    "剧情树与编号 · 编号移至左上角，进度移至右上角。自动整理优化相邻层顺序和分支对齐。",
-    "阅读与写作 · 默认使用清晰黑体。阅读设置可导入本机字体，专注写作窗口扩大到屏幕的 94%。"
+    "对称分支 · 在剧情树点击自动整理。独立的双分支会优先围绕父节点出线居中。",
+    "卡片编号与待办 · 在卡片内部点击起点编号，例如 T07-G01。按分支顺序递增末组数字，手填编号保留。右键单选或多选节点加入待办。",
+    "专注写作 · 默认宽高各占窗口的 90%。拖动右下角或点击减号、加号调整大小，点击 90% 复位。"
   ],
-  "signature": "LyRtgNnRO2k69zHfb3af66IQX2bfOP8037M03Uqacw6mLm+xY6o8zxsKJB5nSEOLV1ikU+s8Jmu5kxNgrzkzDQ=="
+  "signature": "ahU+UfVk1Eas9JBFVA8vc0fghkDd0L7cTQhwn6rb6mk3yPOQ4TB7Mtu/bCkEVlVkS3qOAy4buZqqxUodYqP7BQ=="
 }
