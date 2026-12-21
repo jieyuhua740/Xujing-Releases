@@ -1,12 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.0.5",
-  "file": "Xujing-6.0.5.xupdate",
-  "size": 1943888,
-  "sha256": "d041bf6b895bce79c45ce53ccc18c39efc6c21b7e9157d7517144f88906ce787",
+  "version": "6.0.6",
+  "file": "Xujing-6.0.6.xupdate",
+  "size": 2113005,
+  "sha256": "1b01ec5c5c82ccc46df5a1b62bd4a55a5b3989dc8d4ea9e7a8e022db3c64bbcf",
   "notes": [
-    "直接编辑编号 · 点击卡片顶部的编号行输入。按回车或点击别处保存，按 Esc 放弃。起点编号仍可带动后续编号。",
-    "结局填充 · 设为结局时自动使用色板最后一格浅红色。取消结局后恢复原来的填充。"
+    "框选连线 · 从空白处拖动框选，选中多条线后可统一切换实线、虚线、折线或曲线。",
+    "独立组合 · 新组合可以不填名称，同名也不会合并。清空名称保留组合，右键可取消组合。",
+    "随画布缩放 · 标题、边距和控制点按画布比例缩放。未命名组合隐藏标题。"
   ],
-  "signature": "fwhyPtC4JqKoyBnMKw+XX8kPkF1KAc/DJehsy41G/f/Byc+ZaFLQHMIv/URj2neMxEl2FNt3NufwGO59p7N5DQ=="
+  "signature": "dACUmHCO4IggBHK3yjN19dJNNvx800qO7qQNAeq9KFheexcjL5QU6I3b8AsL/Ws1EQCFXnHaxy3zWGMbGB0CDw=="
 }
