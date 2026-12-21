@@ -1,13 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.0.4",
-  "file": "Xujing-6.0.4.xupdate",
-  "size": 1781496,
-  "sha256": "fb03af4429743972a7ee8abbe5646d1888bb0f0be2456f0c6a944abc4fefef22",
+  "version": "6.0.5",
+  "file": "Xujing-6.0.5.xupdate",
+  "size": 1943888,
+  "sha256": "d041bf6b895bce79c45ce53ccc18c39efc6c21b7e9157d7517144f88906ce787",
   "notes": [
-    "对称分支 · 在剧情树点击自动整理。独立的双分支会优先围绕父节点出线居中。",
-    "卡片编号与待办 · 在卡片内部点击起点编号，例如 T07-G01。按分支顺序递增末组数字，手填编号保留。右键单选或多选节点加入待办。",
-    "专注写作 · 默认宽高各占窗口的 90%。拖动右下角或点击减号、加号调整大小，点击 90% 复位。"
+    "直接编辑编号 · 点击卡片顶部的编号行输入。按回车或点击别处保存，按 Esc 放弃。起点编号仍可带动后续编号。",
+    "结局填充 · 设为结局时自动使用色板最后一格浅红色。取消结局后恢复原来的填充。"
   ],
-  "signature": "ahU+UfVk1Eas9JBFVA8vc0fghkDd0L7cTQhwn6rb6mk3yPOQ4TB7Mtu/bCkEVlVkS3qOAy4buZqqxUodYqP7BQ=="
+  "signature": "fwhyPtC4JqKoyBnMKw+XX8kPkF1KAc/DJehsy41G/f/Byc+ZaFLQHMIv/URj2neMxEl2FNt3NufwGO59p7N5DQ=="
 }
