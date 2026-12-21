@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.0.2",
-  "file": "Xujing-6.0.2.xupdate",
-  "size": 1293537,
-  "sha256": "27ce9f288f070efade554bec6268f7d2b1b1e72286d680a9053323a1419319be",
+  "version": "6.0.3",
+  "file": "Xujing-6.0.3.xupdate",
+  "size": 1529585,
+  "sha256": "63af64c0bc19763f9da5caf7d876b21c2ef27332f3d91b64d7a6530d7c81adaf",
   "notes": [
-    "画布操作 · 在导航图内按空格加左键拖动图内内容。拖动连线菜单左侧手柄移动菜单，双击复位。",
-    "段落样式 · 可新建菱形，或在格式栏切换矩形与菱形。点击卡片右上方的编号，在编辑和剧情树之间同步。",
-    "连接与布局 · 左右拉线时，垂直位移超过起点高度的 2.5 倍才允许转为纵向。剧情树按编辑区上下顺序整理，优先拉直连续路径。"
+    "形状与工具栏 · 拖动左侧手柄移动格式栏，双击复位。点击形状后再选择矩形或菱形。",
+    "剧情树与编号 · 编号移至左上角，进度移至右上角。自动整理优化相邻层顺序和分支对齐。",
+    "阅读与写作 · 默认使用清晰黑体。阅读设置可导入本机字体，专注写作窗口扩大到屏幕的 94%。"
   ],
-  "signature": "xETdcbefbvrwSqKAFh77NJKyim4jkKf8HQ0yDMFvkDGrFgEfAQJ/G1oEF9YuV92r3+8ZjdXWGECQ9A59kW3jCw=="
+  "signature": "LyRtgNnRO2k69zHfb3af66IQX2bfOP8037M03Uqacw6mLm+xY6o8zxsKJB5nSEOLV1ikU+s8Jmu5kxNgrzkzDQ=="
 }
