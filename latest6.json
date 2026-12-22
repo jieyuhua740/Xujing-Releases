@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.0",
-  "file": "Xujing-6.1.0.xupdate",
-  "size": 2406873,
-  "sha256": "b81c6a66d596784479ca1b85ee36c1d604bc80475cbca2586bf92a28677ca8ce",
+  "version": "6.1.1",
+  "file": "Xujing-6.1.1.xupdate",
+  "size": 2626311,
+  "sha256": "c6c0075e2de52cfeab00c3d21850c93cf8b6d0d0bf389e15c88605b5f7e889f5",
   "notes": [
-    "共享剧情 · 打开原创工程，从文件 → 共享剧情选择项目目录并发布。每个目录对应一部作品。",
-    "订阅与更新 · 读者在共享剧情中选择相同目录，核对作者指纹后订阅。启动时自动检查，可手动更新。",
-    "离线阅读 · 本机保留已接受的版本，更新沿用兼容存档与标记。作者再次发布时自动备份上一版。"
+    "连续框选 · 按住 Shift 拖动选框，可追加节点和连线。右键悬停在带三角的菜单项上即可展开下一级。",
+    "批量进度 · 多选节点后右键设为未完成。阅读副本带上未完成、进行中与已完成状态，读者本机标记优先。",
+    "画布细节 · 组合底色更淡，圆角加大。缩小画布时保留清晰边界，选中连线显示细蓝线。"
   ],
-  "signature": "WcDfu7cql3tNPoqpDNOmOYx3+2eooPQR6sVAA/7AaVUSYAQgL78d9TPXloVGNqbo5wT6nG0jwIMaCtLam9n4Dw=="
+  "signature": "tvFJG8WHnPM3oXNSa+oxMHJezU69rSog3adIh0OqPvmwkWHnz+vh9s+hHmItp36D+WmczhokvqW16uhXNQcEDA=="
 }
