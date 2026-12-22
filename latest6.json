@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.10",
-  "file": "Xujing-6.1.10.xupdate",
-  "size": 3321848,
-  "sha256": "c20ec6e12e7537bec8966ce44a9c3ea0077ff3408d5c1046147464e1431b3a94",
+  "version": "6.1.11",
+  "file": "Xujing-6.1.11.xupdate",
+  "size": 3322558,
+  "sha256": "6e7a3f78919a0ab89b9803a218535dd08d8e361c9ce46f8be2492de0a3481bb9",
   "notes": [
-    "修复更新后无法启动 · 修正安装包内部版本，避免启动校验误报。已卡在激活界面时，请退出叙径并使用 6.1.10 独立修复包。",
-    "保留原有数据 · 沿用原有授权、身份和工程。横向与纵向布局可分别保存。"
+    "双击节点阅读 · 在网页和 XJREAD 的剧情树中双击可读节点，自动收起浮窗并显示正文。回退一步可返回原段落。",
+    "只读跳转 · 新导出的 HTML 和 XJREAD 包含全部正文，包括未连接节点和结局后的段落。请先移除私密草稿。旧文件需重新导出。"
   ],
-  "signature": "8+g+Wz5h52oUC/tJxFuq1B2aHNH41vB3WiQnx4/UJrjj6fFgIrAtAqc/+RY37x87HDJGcojOrnS1+qTIbSXJBg=="
+  "signature": "H6oD0M03iCGYjuMOvkQ8aYOzLHNxhPKd68/6sF5U7wZBXuZks5dzKHB9n8llG2jEorCEtRGdSaaEUHCmWaGDBQ=="
 }
