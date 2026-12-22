@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.6",
-  "file": "Xujing-6.1.6.xupdate",
-  "size": 3245694,
-  "sha256": "52df6e99f3538494bd74d555ba04d18b22c9421e2f1b9fb54eb41e1b260bedac",
+  "version": "6.1.7",
+  "file": "Xujing-6.1.7.xupdate",
+  "size": 3317613,
+  "sha256": "b533008cbefbb42d6dbfb33bdc765825d0595aa6ecd83bf1632f663a99aed1bd",
   "notes": [
-    "记住剧情树方向 · 选择横向或纵向后自动保存，切换视图、重新打开工程时保留选择。",
-    "跟随编辑 · 点击跟随编辑，可恢复使用编辑画布的布局。预览和新导出的阅读文件也会采用所选排布。",
-    "阅读副本 · 阅读者选择的横向或纵向保存在本机，不改写作者的文件。"
+    "剧情树独立缩放 · 跟随编辑仅同步节点排布。剧情树使用紧凑卡片，切换视图时各自保留缩放和位置。",
+    "画布缩小至 1% · 滚轮和减号支持继续缩小。长正文在编辑时可滚动，按住 Ctrl 滚轮可缩放画布。",
+    "导出与预览 · 阅读预览、HTML 和 XJREAD 使用相同的剧情树排布。"
   ],
-  "signature": "6YhYzZmhPymjdHUA8KPTxsBbNRNfYgNI1s/jd/ujRIHjQJXPJPhMcfAWmr53va8GYI502rGdmOYVJUq4WXPuDA=="
+  "signature": "SX9MEe+8qd7OwKymN2P5GQMNb/lj573bsOFdNI8tciVrkDix6ljdeM5cPNUk/GPepaEWfJyVpkl3ffeR3V/kAw=="
 }
