@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.1",
-  "file": "Xujing-6.1.1.xupdate",
-  "size": 2626311,
-  "sha256": "c6c0075e2de52cfeab00c3d21850c93cf8b6d0d0bf389e15c88605b5f7e889f5",
+  "version": "6.1.2",
+  "file": "Xujing-6.1.2.xupdate",
+  "size": 2718287,
+  "sha256": "ef776d76656ef4556d15976f19373bb17d131454883319fe1a2c9060c6e28c68",
   "notes": [
-    "连续框选 · 按住 Shift 拖动选框，可追加节点和连线。右键悬停在带三角的菜单项上即可展开下一级。",
-    "批量进度 · 多选节点后右键设为未完成。阅读副本带上未完成、进行中与已完成状态，读者本机标记优先。",
-    "画布细节 · 组合底色更淡，圆角加大。缩小画布时保留清晰边界，选中连线显示细蓝线。"
+    "细虚线组合框 · 边框降低饱和度，缩放时保持细虚线，方便辨认相邻组合。",
+    "组合填充置底 · 组合背景放在节点下方，卡片和文字保留原有颜色。",
+    "未完成标记 · 画布、右键进度菜单和剧情树预览统一使用红底白字。"
   ],
-  "signature": "tvFJG8WHnPM3oXNSa+oxMHJezU69rSog3adIh0OqPvmwkWHnz+vh9s+hHmItp36D+WmczhokvqW16uhXNQcEDA=="
+  "signature": "O2jLmxYFeu1iD9vX2m7xrwJ2F3LLtOIY/zprxCzJPYUC7O9a7mGewv/AOV4wjY94M1PunmEqzHYVK8ymvlrICg=="
 }
