@@ -1,14 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.5",
-  "file": "Xujing-6.1.5.xupdate",
-  "size": 3160005,
-  "sha256": "b5cee4038bf0ee74dc4de24f2b65e15c53c90fbee08e49fb3e202a4f8eb8b559",
+  "version": "6.1.6",
+  "file": "Xujing-6.1.6.xupdate",
+  "size": 3245694,
+  "sha256": "52df6e99f3538494bd74d555ba04d18b22c9421e2f1b9fb54eb41e1b260bedac",
   "notes": [
-    "多选与标签 · 缩放时保留选中的节点和连线，拖动剧情树的分支文字可调整位置。",
-    "双击跳转 · 在阅读副本或导出网页的剧情树上，单击预览，双击可读节点跳转正文。回退可返回上一个位置。",
-    "按画布排布 · 剧情树和新导出的阅读副本、网页沿用编辑画布的位置。旧文件请重新导出。",
-    "Codex 命令行 · 在 AI → MCP 服务管理中启动服务，启用 CLI 并复制命令。本机 Codex 可按已有权限查看、分析和编辑工程。"
+    "记住剧情树方向 · 选择横向或纵向后自动保存，切换视图、重新打开工程时保留选择。",
+    "跟随编辑 · 点击跟随编辑，可恢复使用编辑画布的布局。预览和新导出的阅读文件也会采用所选排布。",
+    "阅读副本 · 阅读者选择的横向或纵向保存在本机，不改写作者的文件。"
   ],
-  "signature": "oXgLjeirRfPUfxdZgk+vpr+BsSkY8v6lCPb0MWaJ9B4LRhfuarq3gxHznOXPmeqUHUI8HP2exyBcUtRTtn09Cg=="
+  "signature": "6YhYzZmhPymjdHUA8KPTxsBbNRNfYgNI1s/jd/ujRIHjQJXPJPhMcfAWmr53va8GYI502rGdmOYVJUq4WXPuDA=="
 }
