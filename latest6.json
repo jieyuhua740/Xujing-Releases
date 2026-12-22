@@ -1,12 +1,14 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.11",
-  "file": "Xujing-6.1.11.xupdate",
-  "size": 3322558,
-  "sha256": "6e7a3f78919a0ab89b9803a218535dd08d8e361c9ce46f8be2492de0a3481bb9",
+  "version": "6.1.12",
+  "file": "Xujing-6.1.12.xupdate",
+  "size": 3328895,
+  "sha256": "19122963189e5d84e9d1d6a692b03ed4580916ba6dabd6d6cf5a67df1e597aca",
   "notes": [
-    "双击节点阅读 · 在网页和 XJREAD 的剧情树中双击可读节点，自动收起浮窗并显示正文。回退一步可返回原段落。",
-    "只读跳转 · 新导出的 HTML 和 XJREAD 包含全部正文，包括未连接节点和结局后的段落。请先移除私密草稿。旧文件需重新导出。"
+    "导出阅读 · 从剧情树跳转后，单线可继续，多线可选择。保留节点状态和画布配色，剧情树初始宽度为窗口的 3/7。",
+    "节点形状 · 矩形显示编号、标题和正文。新增圆形，标题默认为 QTE。菱形仅编辑正文。",
+    "画布操作 · Ctrl 加滚轮缩放，普通滚轮在画布上平移，在卡片内滚动正文。分支标签可沿线拖动。",
+    "剧情树浮窗 · HTML 和 XJREAD 都可以拖动四条边或四个角调整窗口大小。拖动标题栏移动，双击标题栏恢复默认大小和位置。"
   ],
-  "signature": "H6oD0M03iCGYjuMOvkQ8aYOzLHNxhPKd68/6sF5U7wZBXuZks5dzKHB9n8llG2jEorCEtRGdSaaEUHCmWaGDBQ=="
+  "signature": "eNXuPX6BnmwGfuIJ6N3oVNvP8zCns/wv4FJm6QRtlIWdf9nvxwtkCbhz3EL3oofxQfzjJ1At4DOn/cCZdx0jBA=="
 }
