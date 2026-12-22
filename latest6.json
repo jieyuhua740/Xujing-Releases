@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.8",
-  "file": "Xujing-6.1.8.xupdate",
-  "size": 3318858,
-  "sha256": "490d287b7dbc191e3ff257c7f0947e6b07b107c5845b38131f26ba869cfef83f",
+  "version": "6.1.9",
+  "file": "Xujing-6.1.9.xupdate",
+  "size": 3321610,
+  "sha256": "eaea3ba3887767c973b1c034f2b44ddd7cf9ad64cc95f4d2f834bb3f248c9998",
   "notes": [
-    "统一剧情树样式 · HTML 和 XJREAD 预览沿用工程的圆角折线、分支标签和双行卡片。",
-    "看清当前节点 · 大图打开时聚焦当前段落，点击全览可查看全部分支。"
+    "横向和纵向分别保存 · 拖动节点后切换方向，再切回来会恢复原来的位置。保存并重新打开工程也能继续调整。",
+    "自动整理 · 重复点击当前方向保留手动排布。需要重新排列时，点击自动整理。"
   ],
-  "signature": "a4q2a4LCI7mUmwEVAbAJYpiF+6E9fG4goxiiC8HOjfDkS7rPYZnl6ntIncq+4+F+MQ/zqRvdbJx65uOp38vuCw=="
+  "signature": "SPq6Yy43d5vRJrzl1HrRu3roT7cJwuqwrjLmEJ4ldig/gHB/M9oI17ttzVKV27Xr3rSpOKEU2Am4lvU48AhyBQ=="
 }
