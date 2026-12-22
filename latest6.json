@@ -1,14 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.12",
-  "file": "Xujing-6.1.12.xupdate",
-  "size": 3328895,
-  "sha256": "19122963189e5d84e9d1d6a692b03ed4580916ba6dabd6d6cf5a67df1e597aca",
+  "version": "6.1.13",
+  "file": "Xujing-6.1.13.xupdate",
+  "size": 3330274,
+  "sha256": "4270e17ad9d6de56b3918942dddbf14136dbcdbf6ca82437bedb19b700479442",
   "notes": [
-    "导出阅读 · 从剧情树跳转后，单线可继续，多线可选择。保留节点状态和画布配色，剧情树初始宽度为窗口的 3/7。",
-    "节点形状 · 矩形显示编号、标题和正文。新增圆形，标题默认为 QTE。菱形仅编辑正文。",
-    "画布操作 · Ctrl 加滚轮缩放，普通滚轮在画布上平移，在卡片内滚动正文。分支标签可沿线拖动。",
-    "剧情树浮窗 · HTML 和 XJREAD 都可以拖动四条边或四个角调整窗口大小。拖动标题栏移动，双击标题栏恢复默认大小和位置。"
+    "边读边看 · XJREAD 双击节点后保留剧情树。点击空白处收起段落预览，右键可设置未完成、进行中或已完成。",
+    "定位剧情树 · 在阅读页打开浮窗并居中当前段落。默认宽度为页面的 3/7，高度为 7/9。",
+    "紧凑节点 · 新圆形宽高缩至原来的 1/3，默认浅绿色。新菱形宽高缩至原来的 2/3。"
   ],
-  "signature": "eNXuPX6BnmwGfuIJ6N3oVNvP8zCns/wv4FJm6QRtlIWdf9nvxwtkCbhz3EL3oofxQfzjJ1At4DOn/cCZdx0jBA=="
+  "signature": "EYsc/G+Vi0GHaG260GdY01k5j4bpoiuSdx0XQIx0jQHlkzaFaejTG8hMyGYfAxkRRBHQXxefPak6RMESQFaVAg=="
 }
