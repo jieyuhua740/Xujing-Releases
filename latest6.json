@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.14",
-  "file": "Xujing-6.1.14.xupdate",
-  "size": 3333545,
-  "sha256": "c09473fc00b13b19b900cdebde5e0ab662decde190d8ed59cc877f5d9f114116",
+  "version": "6.1.15",
+  "file": "Xujing-6.1.15.xupdate",
+  "size": 3334645,
+  "sha256": "ca33e0676bbe1eb108cc1e165810a7fbdb08f322cf376abc7a800bdbe963b198",
   "notes": [
-    "组合底框 · XJREAD 右侧剧情树显示组合底色、虚线边框和名称，跟随节点一起缩放和平移。",
-    "更新阅读副本 · 请从原工程重新导出，或重新发布共享阅读版本。旧文件没有完整的组合信息。"
+    "锁定分支文字 · XJREAD 沿用作者的连线标签和位置，忽略阅读端以前拖动产生的偏移。作者仍可在 XJShare 中调整。",
+    "淡紫色菱形 · 新建或切换为菱形时，默认使用填充色板的淡紫色。已保存的节点保持原色。"
   ],
-  "signature": "G+WXVy0oEwMsGCh4u7RiQX40Fizy+gt58URKzuFlbaHeuGd9yFIOrlt3RQvjin4XrkeqmVK+XuKo3HK3MXacAA=="
+  "signature": "/+vLdiy68bxBjcX0dYMtQj+OXfdVUwf20yei1AqYG/r/6JZSWv8FsLWvI4nlsb0krS32oQMLLx2i1aw9dzmZBQ=="
 }
