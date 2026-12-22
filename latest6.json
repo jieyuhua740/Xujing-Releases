@@ -1,12 +1,14 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.4",
-  "file": "Xujing-6.1.4.xupdate",
-  "size": 2966439,
-  "sha256": "a2602731e56e36c947b45c62256bd5380bee1f262a1f4b799895b85110c80356",
+  "version": "6.1.5",
+  "file": "Xujing-6.1.5.xupdate",
+  "size": 3160005,
+  "sha256": "b5cee4038bf0ee74dc4de24f2b65e15c53c90fbee08e49fb3e202a4f8eb8b559",
   "notes": [
-    "分支标签 · 菱形的 A、B 分支默认显示是、否。单击连线标签可改名，拖动可以调整位置。",
-    "网页导出 · 支持确认替换旧网页并校验文件。网页标出版本和节点数量，强化正文对比度。剧情树新增可搜索的节点列表。"
+    "多选与标签 · 缩放时保留选中的节点和连线，拖动剧情树的分支文字可调整位置。",
+    "双击跳转 · 在阅读副本或导出网页的剧情树上，单击预览，双击可读节点跳转正文。回退可返回上一个位置。",
+    "按画布排布 · 剧情树和新导出的阅读副本、网页沿用编辑画布的位置。旧文件请重新导出。",
+    "Codex 命令行 · 在 AI → MCP 服务管理中启动服务，启用 CLI 并复制命令。本机 Codex 可按已有权限查看、分析和编辑工程。"
   ],
-  "signature": "JCB2L+f0mSB2bJItsE29z1lg/pwiu9Cl0Qu/VTPmc+9FIKFVoB2f0YyYsZkUt7wSzPlqko/jUidNOHfQCV8qAg=="
+  "signature": "oXgLjeirRfPUfxdZgk+vpr+BsSkY8v6lCPb0MWaJ9B4LRhfuarq3gxHznOXPmeqUHUI8HP2exyBcUtRTtn09Cg=="
 }
