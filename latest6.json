@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.2",
-  "file": "Xujing-6.1.2.xupdate",
-  "size": 2718287,
-  "sha256": "ef776d76656ef4556d15976f19373bb17d131454883319fe1a2c9060c6e28c68",
+  "version": "6.1.3",
+  "file": "Xujing-6.1.3.xupdate",
+  "size": 2797163,
+  "sha256": "699dbd8b55fdc796bfa2ec639228114251a451d6fdcf2f86979b8ab0c98875bc",
   "notes": [
-    "细虚线组合框 · 边框降低饱和度，缩放时保持细虚线，方便辨认相邻组合。",
-    "组合填充置底 · 组合背景放在节点下方，卡片和文字保留原有颜色。",
-    "未完成标记 · 画布、右键进度菜单和剧情树预览统一使用红底白字。"
+    "修复网页正文 · 修复系统深色模式下浅色文字叠在浅色背景上的问题。支持调整背景、字体、字号和行距。",
+    "完整剧情树 · 网页版和阅读副本使用相同的剧情数据。可移动、调整预览窗口大小，右键标记进度。",
+    "离线阅读 · 支持本机存档、回退和全屏。旧网页需从原工程重新导出。"
   ],
-  "signature": "O2jLmxYFeu1iD9vX2m7xrwJ2F3LLtOIY/zprxCzJPYUC7O9a7mGewv/AOV4wjY94M1PunmEqzHYVK8ymvlrICg=="
+  "signature": "NEDSjvBjT+6p+OISY5OJDY8OdHNuP7g3+pN0qZPqvKNg/iyo0fgV3yJTa89zLD4yL3gj+vJ+xFIOj2wEu8L0AQ=="
 }
