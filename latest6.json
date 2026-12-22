@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.9",
-  "file": "Xujing-6.1.9.xupdate",
-  "size": 3321610,
-  "sha256": "eaea3ba3887767c973b1c034f2b44ddd7cf9ad64cc95f4d2f834bb3f248c9998",
+  "version": "6.1.10",
+  "file": "Xujing-6.1.10.xupdate",
+  "size": 3321848,
+  "sha256": "c20ec6e12e7537bec8966ce44a9c3ea0077ff3408d5c1046147464e1431b3a94",
   "notes": [
-    "横向和纵向分别保存 · 拖动节点后切换方向，再切回来会恢复原来的位置。保存并重新打开工程也能继续调整。",
-    "自动整理 · 重复点击当前方向保留手动排布。需要重新排列时，点击自动整理。"
+    "修复更新后无法启动 · 修正安装包内部版本，避免启动校验误报。已卡在激活界面时，请退出叙径并使用 6.1.10 独立修复包。",
+    "保留原有数据 · 沿用原有授权、身份和工程。横向与纵向布局可分别保存。"
   ],
-  "signature": "SPq6Yy43d5vRJrzl1HrRu3roT7cJwuqwrjLmEJ4ldig/gHB/M9oI17ttzVKV27Xr3rSpOKEU2Am4lvU48AhyBQ=="
+  "signature": "8+g+Wz5h52oUC/tJxFuq1B2aHNH41vB3WiQnx4/UJrjj6fFgIrAtAqc/+RY37x87HDJGcojOrnS1+qTIbSXJBg=="
 }
