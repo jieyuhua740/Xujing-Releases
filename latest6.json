@@ -1,13 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.3",
-  "file": "Xujing-6.1.3.xupdate",
-  "size": 2797163,
-  "sha256": "699dbd8b55fdc796bfa2ec639228114251a451d6fdcf2f86979b8ab0c98875bc",
+  "version": "6.1.4",
+  "file": "Xujing-6.1.4.xupdate",
+  "size": 2966439,
+  "sha256": "a2602731e56e36c947b45c62256bd5380bee1f262a1f4b799895b85110c80356",
   "notes": [
-    "修复网页正文 · 修复系统深色模式下浅色文字叠在浅色背景上的问题。支持调整背景、字体、字号和行距。",
-    "完整剧情树 · 网页版和阅读副本使用相同的剧情数据。可移动、调整预览窗口大小，右键标记进度。",
-    "离线阅读 · 支持本机存档、回退和全屏。旧网页需从原工程重新导出。"
+    "分支标签 · 菱形的 A、B 分支默认显示是、否。单击连线标签可改名，拖动可以调整位置。",
+    "网页导出 · 支持确认替换旧网页并校验文件。网页标出版本和节点数量，强化正文对比度。剧情树新增可搜索的节点列表。"
   ],
-  "signature": "NEDSjvBjT+6p+OISY5OJDY8OdHNuP7g3+pN0qZPqvKNg/iyo0fgV3yJTa89zLD4yL3gj+vJ+xFIOj2wEu8L0AQ=="
+  "signature": "JCB2L+f0mSB2bJItsE29z1lg/pwiu9Cl0Qu/VTPmc+9FIKFVoB2f0YyYsZkUt7wSzPlqko/jUidNOHfQCV8qAg=="
 }
