@@ -1,11 +1,11 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.18",
-  "file": "Xujing-6.1.18.xupdate",
-  "size": 3345425,
-  "sha256": "1e159995ab8d02316ebc29dd1864153774bffaa9d8c95340d07fefb3b9ea4e74",
+  "version": "6.1.19",
+  "file": "Xujing-6.1.19.xupdate",
+  "size": 3347608,
+  "sha256": "ce5d689069097fbae0403529911faa7ce1b217266a8a816f30e683b4131e0004",
   "notes": [
-    "精简剧情树 JSON · 同时生成同名 Markdown 导入说明。保留节点类型、剧情、跳转路线和排布。导出时排除背包、成就、颜色、完成状态、组合、变量和分支条件。工程内数据保持不变。"
+    "剧情树打包导出 · 操作历史右侧可导出整棵树。框选节点后右键可导出选区，确认后将 JSON 和 MD 说明保存到同一个 ZIP。"
   ],
-  "signature": "8zFeBP6A28V6llKN9EZVbAy92bzhaSD8sOkFh4iEvzDrboqX0LSjUYK29eJsmLGY1Ra+1/U3nVT12iFPJFapDw=="
+  "signature": "IGDeBxJCp7DyK6DhUsT1RzGEMi3sTpyFqn8ahPtpp1/VdvtZKQoO4dQekCZWkyStdS18BDMZj0BBVTQbXmrlDw=="
 }
