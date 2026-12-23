@@ -1,12 +1,11 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.15",
-  "file": "Xujing-6.1.15.xupdate",
-  "size": 3334645,
-  "sha256": "ca33e0676bbe1eb108cc1e165810a7fbdb08f322cf376abc7a800bdbe963b198",
+  "version": "6.1.16",
+  "file": "Xujing-6.1.16.xupdate",
+  "size": 3334486,
+  "sha256": "1f8bde9f3d82a47f47baf12e456ec3b440b95c99f31db76ce371ef4ddc139f46",
   "notes": [
-    "锁定分支文字 · XJREAD 沿用作者的连线标签和位置，忽略阅读端以前拖动产生的偏移。作者仍可在 XJShare 中调整。",
-    "淡紫色菱形 · 新建或切换为菱形时，默认使用填充色板的淡紫色。已保存的节点保持原色。"
+    "剧情树预览尺寸 · 每次打开预览，宽度为叙径当前窗口内容区的 3/7，高度为 7/9。可手动拖动和调整大小，双击标题栏恢复默认。"
   ],
-  "signature": "/+vLdiy68bxBjcX0dYMtQj+OXfdVUwf20yei1AqYG/r/6JZSWv8FsLWvI4nlsb0krS32oQMLLx2i1aw9dzmZBQ=="
+  "signature": "V5keHLmVN2p+a0TyGqkWnW2YC+tF3ocpMjwUvoZJulOfiXTVLHMS6STJNPOK1udohrzAESQJB8QfuweLRs8bDw=="
 }
