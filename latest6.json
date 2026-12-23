@@ -1,13 +1,11 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.17",
-  "file": "Xujing-6.1.17.xupdate",
-  "size": 3340788,
-  "sha256": "b964ccc5e0b194e6f97c17ac43b50cb12d6a445d350af13ce6a1f46c43f10373",
+  "version": "6.1.18",
+  "file": "Xujing-6.1.18.xupdate",
+  "size": 3345425,
+  "sha256": "1e159995ab8d02316ebc29dd1864153774bffaa9d8c95340d07fefb3b9ea4e74",
   "notes": [
-    "剧情树导出 JSON · 在本机工程的剧情树中导出节点、编号、正文、分支条件、路线与布局。",
-    "工程删除保护 · 右键最近工程管理记录、回收草稿。删除本地磁盘文件需二次确认，保留本机草稿。",
-    "AI 提案确认 · 预览确认时核对实际内容，单纯移动视图不再导致提案过期。"
+    "精简剧情树 JSON · 同时生成同名 Markdown 导入说明。保留节点类型、剧情、跳转路线和排布。导出时排除背包、成就、颜色、完成状态、组合、变量和分支条件。工程内数据保持不变。"
   ],
-  "signature": "3tmec88WbWNmzYBbGhC5kIiU91JuvcjpFUdNi4t6v44Jp0D4Xf9bwHQwrxsOIYIo1NN7PG85LKsdsN70AGT6CA=="
+  "signature": "8zFeBP6A28V6llKN9EZVbAy92bzhaSD8sOkFh4iEvzDrboqX0LSjUYK29eJsmLGY1Ra+1/U3nVT12iFPJFapDw=="
 }
