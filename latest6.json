@@ -1,13 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.21",
-  "file": "Xujing-6.1.21.xupdate",
-  "size": 3374769,
-  "sha256": "b8a905a9fdfe512d5dbeaba258ab9ffc1fb9150abc612b92329377c5a0596286",
+  "version": "6.1.22",
+  "file": "Xujing-6.1.22.xupdate",
+  "size": 3382451,
+  "sha256": "027fa1d4c5256002103feacacd2db2093d36af847030fc11d01ec299455f46aa",
   "notes": [
-    "变量与汇总 · 工作面板支持拖动边框调节大小。变量与规则分区显示，点击定位查看关联节点。",
-    "变量判断 · 工具栏可按已有变量创建条件、数值、文本判断和互补分支。规则表单适配窗口，红星随画布缩小。",
-    "布局与菜单 · 自动整理后可恢复整理前布局，QTE 二级菜单箭头靠右显示。"
+    "剧情树 JSON 第 3 版 · 区分直接跳转、玩家选择、变量判定和 QTE。授权编辑者可从 XJShare 导出完整剧情树和选区。",
+    "节点状态 · 右键记录两条路线的相反状态，合流后在后续节点按开关自动分流。"
   ],
-  "signature": "BmNaaJ6ylZ4MdAq5lTIOB92m0An5pyO4UlZcz6r/55MuaL6Mj9aas++dMy1W8AUMfPkoUGELFwn8J8JhCm7hCw=="
+  "signature": "Lo8Famd5w6JpnFDwpMx7xGa7FsdrGGU6GwnIg/yEVvI46qw+WS+r+x0z8l4wTkDv8HP9coPm09oxEjkpq8QzCg=="
 }
