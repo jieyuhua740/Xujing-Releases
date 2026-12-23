@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.20",
-  "file": "Xujing-6.1.20.xupdate",
-  "size": 3364596,
-  "sha256": "bd058778e3c52417cb7568e2a38666cf1d62f48c997589205a4d28198c2e26e9",
+  "version": "6.1.21",
+  "file": "Xujing-6.1.21.xupdate",
+  "size": 3374769,
+  "sha256": "b8a905a9fdfe512d5dbeaba258ab9ffc1fb9150abc612b92329377c5a0596286",
   "notes": [
-    "QTE 与写作上下文 · 新建单项、组合或自定义互动，生成成功和失败出口。编辑画布右键导出关联剧情或选区。",
-    "变量与汇总 · 工作面板切换全局与选区。点击连线红星查看条件和效果。",
-    "剧情树 JSON 第 2 版 · 增加图形、变量、规则及组合 QTE 步骤，继续与说明一起打包。"
+    "变量与汇总 · 工作面板支持拖动边框调节大小。变量与规则分区显示，点击定位查看关联节点。",
+    "变量判断 · 工具栏可按已有变量创建条件、数值、文本判断和互补分支。规则表单适配窗口，红星随画布缩小。",
+    "布局与菜单 · 自动整理后可恢复整理前布局，QTE 二级菜单箭头靠右显示。"
   ],
-  "signature": "5oigofas17Tc70lDIzIJGoKd2ulsRxC7LhLxpYvswT6oYWWwYm5RfC2hMRVGMVVnN6TFohpNtR6JLDmztUMTBw=="
+  "signature": "BmNaaJ6ylZ4MdAq5lTIOB92m0An5pyO4UlZcz6r/55MuaL6Mj9aas++dMy1W8AUMfPkoUGELFwn8J8JhCm7hCw=="
 }
