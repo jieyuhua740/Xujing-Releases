@@ -1,11 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.16",
-  "file": "Xujing-6.1.16.xupdate",
-  "size": 3334486,
-  "sha256": "1f8bde9f3d82a47f47baf12e456ec3b440b95c99f31db76ce371ef4ddc139f46",
+  "version": "6.1.17",
+  "file": "Xujing-6.1.17.xupdate",
+  "size": 3340788,
+  "sha256": "b964ccc5e0b194e6f97c17ac43b50cb12d6a445d350af13ce6a1f46c43f10373",
   "notes": [
-    "剧情树预览尺寸 · 每次打开预览，宽度为叙径当前窗口内容区的 3/7，高度为 7/9。可手动拖动和调整大小，双击标题栏恢复默认。"
+    "剧情树导出 JSON · 在本机工程的剧情树中导出节点、编号、正文、分支条件、路线与布局。",
+    "工程删除保护 · 右键最近工程管理记录、回收草稿。删除本地磁盘文件需二次确认，保留本机草稿。",
+    "AI 提案确认 · 预览确认时核对实际内容，单纯移动视图不再导致提案过期。"
   ],
-  "signature": "V5keHLmVN2p+a0TyGqkWnW2YC+tF3ocpMjwUvoZJulOfiXTVLHMS6STJNPOK1udohrzAESQJB8QfuweLRs8bDw=="
+  "signature": "3tmec88WbWNmzYBbGhC5kIiU91JuvcjpFUdNi4t6v44Jp0D4Xf9bwHQwrxsOIYIo1NN7PG85LKsdsN70AGT6CA=="
 }
