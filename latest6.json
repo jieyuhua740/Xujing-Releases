@@ -1,13 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.27",
-  "file": "Xujing-6.1.27.xupdate",
-  "size": 3398406,
-  "sha256": "c18020383365672e65b07965d189978a1ba8afce719deabd3ecca705a771c8b7",
+  "version": "6.1.28",
+  "file": "Xujing-6.1.28.xupdate",
+  "size": 3406482,
+  "sha256": "adbf204ac1b8c071fb468a0cd4195f7b6c876d7ef2dfc575e784a8ce1736bba5",
   "notes": [
-    "工程文件 · 画布显示实际文件名，导出菜单标注 .xjstory 和 .xjshare。支持同一作者跨工程复制节点、连线及相关变量。",
-    "工程授权 · 可批量添加工程设备码，独立工程密码最低 6 个字符。",
-    "画布 · 优化缩小比例，修正圆形图标，增加白色填充。"
+    "日间主题 · 白色面板搭配雾蓝灰和珊瑚红。",
+    "夜间主题 · 炭灰画布、低对比点阵、灰色连线与细亮选框，搭配暖桃色控件。"
   ],
-  "signature": "zScrW4x5W6WfodsfOPOJ8LSQ4/p6Jh9BEusET4zsX+mJwbd6XkD+fkbznw3rdOR5EDeIpV5O243z8n/Yu/UQBg=="
+  "signature": "9bVlOvvNYZC8R9gKRIdknt2ubxJa50RG+llbcltQ4QQ3b4mkidXDBaiFmIriM5V0zp1yA3dUkIqTAt/D8UJmDw=="
 }
