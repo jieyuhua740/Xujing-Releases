@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.29",
-  "file": "Xujing-6.1.29.xupdate",
-  "size": 3407077,
-  "sha256": "c3d81ec9c897aa74e05b08ebc0874cabe6a32256753fa9faca21f3523238595d",
+  "version": "6.1.30",
+  "file": "Xujing-6.1.30.xupdate",
+  "size": 3409248,
+  "sha256": "29248879d143b7c2e8763d88f3ccd35c343f818568af57ff30265c2f975e7630",
   "notes": [
-    "日间界面 · 新建段落改用深青灰，导航采用浅灰底和白色选中项，画布底色更浅。",
-    "画布点阵 · 日间和夜间均使用更细的小点，默认间距 16 像素。"
+    "画布点阵 · 网格随画布平移和缩放，100% 保留原点阵参数。",
+    "界面优化 · 新建段落使用浅蓝色，调整夜间按钮及弹窗背景，减少正常返回工作台时的空恢复提示。"
   ],
-  "signature": "S1ke9DKWkAux6hWES6CB3QDvm86HuGGz8Rk/e96aHS1o8gsa1aoRt2z6qNf2tzTqNQsU5DmwpPRdSXEpT6nfDQ=="
+  "signature": "uejVFH0h1+acQkw1NdqkzUh7oMh1uI7yvRiJU/4aTlR0WSst1vZR24mbVUNTDI6HYYnzjVpVH/nN9sqiQdbGBQ=="
 }
