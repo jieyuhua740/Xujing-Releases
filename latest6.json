@@ -1,13 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.25",
-  "file": "Xujing-6.1.25.xupdate",
-  "size": 3390177,
-  "sha256": "63b12d2a7566ff3fcd87873d01f6fc3ba8bf4d80b6a967475a187f2f9289da51",
+  "version": "6.1.26",
+  "file": "Xujing-6.1.26.xupdate",
+  "size": 3393774,
+  "sha256": "1fd86c15a7dd026431f63b7c290d7784aee45e7ac66cdfe4e40f4f7f7d93e677",
   "notes": [
-    "画布 · 拖动选框到边缘可继续平移，缩小画布时箭头同步缩小。",
-    "查找和替换 · 逐处定位并高亮，替换后保留窗口。",
-    "离线更新 · 打开工程时可安装离线包，重启前自动保存并备份。"
+    "即时查找 · 输入或粘贴文字后定位并高亮首处匹配，支持中文输入法。",
+    "夜间模式 · 优化搜索面板、剧情树节点、QTE 标题和连线文字的可读性。"
   ],
-  "signature": "xVnAUGLC+tMJ02TBuifOCvBlXbCJf+nAnswgsz4ypL/nPIau6CysDtA59i8ATbaljqToYLacIzPLjGD0MXT6CA=="
+  "signature": "fNrl131TrNPb3hN4M6/yIkUSFqgniDy+LcQvZpx0u+gnIrNbJIj2UZpoSoRj2C4QKS6fDhZM6LbSIGofozgVCg=="
 }
