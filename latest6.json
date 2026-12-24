@@ -1,12 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.26",
-  "file": "Xujing-6.1.26.xupdate",
-  "size": 3393774,
-  "sha256": "1fd86c15a7dd026431f63b7c290d7784aee45e7ac66cdfe4e40f4f7f7d93e677",
+  "version": "6.1.27",
+  "file": "Xujing-6.1.27.xupdate",
+  "size": 3398406,
+  "sha256": "c18020383365672e65b07965d189978a1ba8afce719deabd3ecca705a771c8b7",
   "notes": [
-    "即时查找 · 输入或粘贴文字后定位并高亮首处匹配，支持中文输入法。",
-    "夜间模式 · 优化搜索面板、剧情树节点、QTE 标题和连线文字的可读性。"
+    "工程文件 · 画布显示实际文件名，导出菜单标注 .xjstory 和 .xjshare。支持同一作者跨工程复制节点、连线及相关变量。",
+    "工程授权 · 可批量添加工程设备码，独立工程密码最低 6 个字符。",
+    "画布 · 优化缩小比例，修正圆形图标，增加白色填充。"
   ],
-  "signature": "fNrl131TrNPb3hN4M6/yIkUSFqgniDy+LcQvZpx0u+gnIrNbJIj2UZpoSoRj2C4QKS6fDhZM6LbSIGofozgVCg=="
+  "signature": "zScrW4x5W6WfodsfOPOJ8LSQ4/p6Jh9BEusET4zsX+mJwbd6XkD+fkbznw3rdOR5EDeIpV5O243z8n/Yu/UQBg=="
 }
