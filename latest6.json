@@ -1,11 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.24",
-  "file": "Xujing-6.1.24.xupdate",
-  "size": 3383475,
-  "sha256": "a226c63e146de1b039b17de38e29a2fb43f23cd5533f2ae234c94ba12b5060f6",
+  "version": "6.1.25",
+  "file": "Xujing-6.1.25.xupdate",
+  "size": 3390177,
+  "sha256": "63b12d2a7566ff3fcd87873d01f6fc3ba8bf4d80b6a967475a187f2f9289da51",
   "notes": [
-    "统一修改进度 · 在编辑画布或剧情树中多选节点，右键统一修改进度。一次撤销可恢复各自原来的进度。"
+    "画布 · 拖动选框到边缘可继续平移，缩小画布时箭头同步缩小。",
+    "查找和替换 · 逐处定位并高亮，替换后保留窗口。",
+    "离线更新 · 打开工程时可安装离线包，重启前自动保存并备份。"
   ],
-  "signature": "LachcOD2MWe5w/ZVIOW8U34fKTyUm/PjF2mVlarNB3dpIruatfE6n8ZP2b3MC9s4pAhAKwMLK3kwEkvkVYJIBQ=="
+  "signature": "xVnAUGLC+tMJ02TBuifOCvBlXbCJf+nAnswgsz4ypL/nPIau6CysDtA59i8ATbaljqToYLacIzPLjGD0MXT6CA=="
 }
