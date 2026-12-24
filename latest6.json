@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.28",
-  "file": "Xujing-6.1.28.xupdate",
-  "size": 3406482,
-  "sha256": "adbf204ac1b8c071fb468a0cd4195f7b6c876d7ef2dfc575e784a8ce1736bba5",
+  "version": "6.1.29",
+  "file": "Xujing-6.1.29.xupdate",
+  "size": 3407077,
+  "sha256": "c3d81ec9c897aa74e05b08ebc0874cabe6a32256753fa9faca21f3523238595d",
   "notes": [
-    "日间主题 · 白色面板搭配雾蓝灰和珊瑚红。",
-    "夜间主题 · 炭灰画布、低对比点阵、灰色连线与细亮选框，搭配暖桃色控件。"
+    "日间界面 · 新建段落改用深青灰，导航采用浅灰底和白色选中项，画布底色更浅。",
+    "画布点阵 · 日间和夜间均使用更细的小点，默认间距 16 像素。"
   ],
-  "signature": "9bVlOvvNYZC8R9gKRIdknt2ubxJa50RG+llbcltQ4QQ3b4mkidXDBaiFmIriM5V0zp1yA3dUkIqTAt/D8UJmDw=="
+  "signature": "S1ke9DKWkAux6hWES6CB3QDvm86HuGGz8Rk/e96aHS1o8gsa1aoRt2z6qNf2tzTqNQsU5DmwpPRdSXEpT6nfDQ=="
 }
