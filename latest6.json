@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.2.3",
-  "file": "Xujing-6.2.3.xupdate",
-  "size": 3892189,
-  "sha256": "c15dca289a8efe5d85b02be412fb81ef89c08b20ae2edc2b7e599bfc1b8b649d",
+  "version": "6.2.4",
+  "file": "Xujing-6.2.4.xupdate",
+  "size": 4462830,
+  "sha256": "efc098a1555146ebaf8d01f8e40d767f281c11eec212448ad0be8ab052686ccd",
   "notes": [
-    "自动整理 · 长线合并通道，按汇合位置调整分支顺序。",
-    "工作台与画布 · 简化工作台，调整昼夜配色、端点缩放和连线选中样式。"
+    "自动整理 · 剧情编辑支持整理和恢复布局，优先拉直连续路径。",
+    "界面 · 更新工作台、设置和文件图标，修正连线缩放与 QTE 菜单遮罩。"
   ],
-  "signature": "OkvgAceMU7GTTiyZ03+qi8SYGkqFuao5/O9KtaIUMwc5ZMHPR+hDOyTST8t4aGE9t62GFOLXSzfSzT/qLOcHBw=="
+  "signature": "ZuEou3PDhfqJ4xeP0YG4koDh4+daN+FlM+EUsCrFXFCQgFpZUvRaaRk1beqNZVN6Lp8CvbbkVbwwKyahxxzWBw=="
 }
