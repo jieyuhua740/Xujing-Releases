@@ -1,12 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.31",
-  "file": "Xujing-6.1.31.xupdate",
-  "size": 3410195,
-  "sha256": "363f15348a89d4431441083cea90f274f77081be3acf6fb788f22b7078e9057d",
+  "version": "6.1.32",
+  "file": "Xujing-6.1.32.xupdate",
+  "size": 3418640,
+  "sha256": "7da05a79397714d83a2775ee27504a111c866f29a87dfc6bf5fa1dbfab9706f7",
   "notes": [
-    "点阵渐隐 · 缩小画布时网格点逐渐变淡，20% 及以下隐藏，100% 保持原有显示。",
-    "日间按钮 · 工作台、设置及常用弹窗的主要按钮统一使用浅蓝底和深蓝文字。"
+    "矩形编号 · MCP 和 XJAI 支持单独修改编号、标题与正文。",
+    "选线 · 使用工具栏选线按钮，单击或框选多条连线，Shift 追加。",
+    "剧情树 · 分支对称整理，导出时可选择整理副本。"
   ],
-  "signature": "4u6TnqpLkvZf1/RZO2Wfqm24T6HWYnwBgn/7d3MzBt5GnCKS2RTgiNxiaU58epywGGqxmzV95ecZLzJ7BzFnAw=="
+  "signature": "+oZQ92KpG+rGBbmxdyP8pP4Px0hGVjB62hBNr5d+ox3/wxLWq+spk9QxGM2Pk0rBh8MPodLV8KqnCs73WphRDg=="
 }
