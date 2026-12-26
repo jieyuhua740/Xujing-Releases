@@ -1,12 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.2.4",
-  "file": "Xujing-6.2.4.xupdate",
-  "size": 4462830,
-  "sha256": "efc098a1555146ebaf8d01f8e40d767f281c11eec212448ad0be8ab052686ccd",
+  "version": "6.2.5",
+  "file": "Xujing-6.2.5.xupdate",
+  "size": 4369117,
+  "sha256": "a24f485c8cd68e587bb08aa3d4a99059df4eb1bb8f148b8d920f2a9c65529503",
   "notes": [
-    "自动整理 · 剧情编辑支持整理和恢复布局，优先拉直连续路径。",
-    "界面 · 更新工作台、设置和文件图标，修正连线缩放与 QTE 菜单遮罩。"
+    "画布 · 优化直线对齐和选项标签缩放，连接点外移。",
+    "连线 · 默认日间实线、夜间虚线，手动线型优先。",
+    "工作台 · 使用横向光线标志和透明胶片齿孔。"
   ],
-  "signature": "ZuEou3PDhfqJ4xeP0YG4koDh4+daN+FlM+EUsCrFXFCQgFpZUvRaaRk1beqNZVN6Lp8CvbbkVbwwKyahxxzWBw=="
+  "signature": "szNVNkHlLViQNVZ1xcMSCbYjuXZRytEWcelzvRGjbt9cV0vMw9R54+Smk2A2fXnwhhnQWodxbwIjqrzAhyvMCQ=="
 }
