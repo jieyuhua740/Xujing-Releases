@@ -1,12 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.2.1",
-  "file": "Xujing-6.2.1.xupdate",
-  "size": 3882786,
-  "sha256": "5d09e2aa5c3a8b68a61d220bef5868ab208a6253d9591a4fcc10ffa239c485a5",
+  "version": "6.2.2",
+  "file": "Xujing-6.2.2.xupdate",
+  "size": 3886849,
+  "sha256": "473977f04f1d16de71db17de9439d57d61d9e19a0d943afc6b169dab9eae7b33",
   "notes": [
-    "全新工作台 · 以分支光轨和全新叙径标志呈现创作起点。",
-    "深色模式 · 调整夜间阅读、卡片层级与节点和连线的选中反馈。"
+    "剧情树整理 · 跨层连线预留空间，分支和汇合点局部对齐。",
+    "创作工作台 · 更新胶片标志与工作台，优化昼夜画布、连接点和选中反馈。"
   ],
-  "signature": "/fYD6FxhofI5kNpYxir3wlmOj6xPZmLWsIwm2R9L87PrAzz+nWw7fQhAmv/YJO7tJebvQt/XGnVLYkunX9k1DQ=="
+  "signature": "YFBc38hds4VwfKRxRLQLjhX/GRTGDir7CLhdXkW+37FARaEpea2Dk1AYi3qAlZrhcYgB2MtfldPASG7T1/NUAQ=="
 }
