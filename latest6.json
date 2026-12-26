@@ -1,13 +1,12 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.2.0",
-  "file": "Xujing-6.2.0.xupdate",
-  "size": 3420268,
-  "sha256": "789a46e7db36d0177a886241d3d39ec603ca8619c087df51373bce2131acca6b",
+  "version": "6.2.1",
+  "file": "Xujing-6.2.1.xupdate",
+  "size": 3882786,
+  "sha256": "5d09e2aa5c3a8b68a61d220bef5868ab208a6253d9591a4fcc10ffa239c485a5",
   "notes": [
-    "剧情树 · 分支共用出口，汇合共用入口，横纵布局对称整理。",
-    "画布 · 左键直接选线和框选，优化夜间填充和点阵。",
-    "工作台 · 整行打开工程，简化工程管理与 AI 菜单。"
+    "全新工作台 · 以分支光轨和全新叙径标志呈现创作起点。",
+    "深色模式 · 调整夜间阅读、卡片层级与节点和连线的选中反馈。"
   ],
-  "signature": "55ANbeMPvtWnPVyzw2BnCNOiKRcY3wMR8hkP7g8/Ru86GZ2zWY0FtmC8Izz07SNjKvdssrtK2KajtmHADOgjCQ=="
+  "signature": "/fYD6FxhofI5kNpYxir3wlmOj6xPZmLWsIwm2R9L87PrAzz+nWw7fQhAmv/YJO7tJebvQt/XGnVLYkunX9k1DQ=="
 }
