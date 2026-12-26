@@ -1,13 +1,13 @@
 {
   "platform": "XJ5-win-x64-45.8.2",
-  "version": "6.1.32",
-  "file": "Xujing-6.1.32.xupdate",
-  "size": 3418640,
-  "sha256": "7da05a79397714d83a2775ee27504a111c866f29a87dfc6bf5fa1dbfab9706f7",
+  "version": "6.2.0",
+  "file": "Xujing-6.2.0.xupdate",
+  "size": 3420268,
+  "sha256": "789a46e7db36d0177a886241d3d39ec603ca8619c087df51373bce2131acca6b",
   "notes": [
-    "矩形编号 · MCP 和 XJAI 支持单独修改编号、标题与正文。",
-    "选线 · 使用工具栏选线按钮，单击或框选多条连线，Shift 追加。",
-    "剧情树 · 分支对称整理，导出时可选择整理副本。"
+    "剧情树 · 分支共用出口，汇合共用入口，横纵布局对称整理。",
+    "画布 · 左键直接选线和框选，优化夜间填充和点阵。",
+    "工作台 · 整行打开工程，简化工程管理与 AI 菜单。"
   ],
-  "signature": "+oZQ92KpG+rGBbmxdyP8pP4Px0hGVjB62hBNr5d+ox3/wxLWq+spk9QxGM2Pk0rBh8MPodLV8KqnCs73WphRDg=="
+  "signature": "55ANbeMPvtWnPVyzw2BnCNOiKRcY3wMR8hkP7g8/Ru86GZ2zWY0FtmC8Izz07SNjKvdssrtK2KajtmHADOgjCQ=="
 }
